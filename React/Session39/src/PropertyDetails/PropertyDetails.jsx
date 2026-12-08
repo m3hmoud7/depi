@@ -10,12 +10,12 @@ export default function PropertyDetails() {
         <div className="container">
           <div className="row">
             <div className="col-lg-8">
-              <div className="main-image">
+              <div className="main-image mb-2">
                 <img src="assets/images/single-property.jpg" alt="" />
               </div>
               <div className="main-content">
                 <span className="category">Apparment</span>
-                <h4>24 New Street Miami, OR 24560</h4>
+                <h4 className="mt-2">24 New Street Miami, OR 24560</h4>
                 <p>
                   Get <strong>the best villa agency</strong> HTML CSS Bootstrap
                   Template for your company website. TemplateMo provides you the{" "}
