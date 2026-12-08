@@ -1,0 +1,1603 @@
+{
+  "meta": {
+    "title": "Egypt Villas Listings",
+    "description": "Demo listings for frontend practice, including villas, apartments, duplexes, penthouses, and hotel apartments.",
+    "total": 30,
+    "currency": "USD",
+    "note": "Demo data only. Prices, agent details, ratings, availability, coordinates, and payment information are fictional. USD prices use an illustrative fixed rate of 1 USD = 50 EGP and are not live market prices.",
+    "exchange_rate_used": "1 USD = 50 EGP (illustrative rate)",
+    "last_updated": "2026-12-05"
+  },
+  "villas": [
+    {
+      "id": 1,
+      "name": "Palm Residence Villa",
+      "type": "Luxury Villa",
+      "purpose": "For Sale",
+      "price": 250000,
+      "currency": "USD",
+      "price_egp": 12500000,
+      "location": {
+        "city": "New Cairo",
+        "area": "Fifth Settlement",
+        "country": "Egypt",
+        "coordinates": {
+          "lat": 30.0131,
+          "lng": 31.4913
+        }
+      },
+      "address": "North 90 Street, Fifth Settlement, New Cairo",
+      "area_sqm": 320,
+      "land_area_sqm": 450,
+      "bedrooms": 5,
+      "bathrooms": 4,
+      "living_rooms": 2,
+      "floors": 2,
+      "parking_spaces": 2,
+      "furnished": false,
+      "amenities": [
+        "Private garden",
+        "Private garage",
+        "Terrace",
+        "Security",
+        "Central air conditioning"
+      ],
+      "description": "A spacious family villa in a quiet gated community, offering a landscaped private garden, bright reception rooms, and practical bedroom separation. Modern finishes, covered parking, and quick access to North 90 Street make it a comfortable choice for year-round family living.",
+      "year_built": 2022,
+      "status": "Available",
+      "images": [
+        "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "rating": 4.8,
+      "reviews_count": 18,
+      "agent": {
+        "name": "Mona Adel",
+        "phone": "+20 100 123 4567",
+        "email": "mona@example.com"
+      },
+      "verification_status": "Verified",
+      "payment_options": ["Cash", "Installments"],
+      "property_category": "Villa",
+      "parking_type": "Private covered parking",
+      "discount_percentage": 10
+    },
+    {
+      "id": 2,
+      "name": "Azure Coast Villa",
+      "type": "Hotel Apartment",
+      "purpose": "For Rent",
+      "price": 125,
+      "currency": "USD",
+      "price_egp": 6250,
+      "location": {
+        "city": "North Coast",
+        "area": "Sidi Abdel Rahman",
+        "country": "Egypt",
+        "coordinates": {
+          "lat": 30.9898,
+          "lng": 28.6796
+        }
+      },
+      "address": "Sidi Abdel Rahman, North Coast",
+      "area_sqm": 78,
+      "land_area_sqm": 0,
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "living_rooms": 1,
+      "floors": 1,
+      "parking_spaces": 1,
+      "furnished": true,
+      "amenities": [
+        "Private pool",
+        "Sea view",
+        "Beach access",
+        "Garden",
+        "Wi-Fi",
+        "Air conditioning"
+      ],
+      "description": "A bright furnished holiday villa moments from the beach, with a private pool and a generous outdoor lounge for relaxed summer evenings. The practical two-floor plan suits families and small groups, while the nearby shoreline and resort services keep every stay easy and enjoyable.",
+      "year_built": 2021,
+      "status": "Available",
+      "images": [
+        "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "rating": 4.9,
+      "reviews_count": 32,
+      "agent": {
+        "name": "Omar Hassan",
+        "phone": "+20 101 234 5678",
+        "email": "omar@example.com"
+      },
+      "verification_status": "Verified",
+      "minimum_stay_nights": 3,
+      "price_period": "per_night",
+      "property_category": "Hotel Apartment",
+      "parking_type": "Dedicated parking space",
+      "unit_floor": 6,
+      "discount_percentage": 15
+    },
+    {
+      "id": 3,
+      "name": "Green Valley Villa",
+      "type": "Standalone Villa",
+      "purpose": "For Sale",
+      "price": 178000,
+      "currency": "USD",
+      "price_egp": 8900000,
+      "location": {
+        "city": "Sheikh Zayed",
+        "area": "Green Belt",
+        "country": "Egypt",
+        "coordinates": {
+          "lat": 30.0576,
+          "lng": 30.9605
+        }
+      },
+      "address": "Green Belt, Sheikh Zayed City",
+      "area_sqm": 280,
+      "land_area_sqm": 400,
+      "bedrooms": 4,
+      "bathrooms": 4,
+      "living_rooms": 2,
+      "floors": 3,
+      "parking_spaces": 2,
+      "furnished": false,
+      "amenities": [
+        "Garden",
+        "Roof terrace",
+        "Garage",
+        "Clubhouse",
+        "Security"
+      ],
+      "description": "A standalone villa with a practical family layout, landscaped surroundings, and direct access to the main roads of Sheikh Zayed. Its roof terrace and separate reception areas create flexible spaces for entertaining, working from home, or enjoying quiet weekends outdoors.",
+      "year_built": 2020,
+      "status": "Available",
+      "images": [
+        "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "rating": 4.6,
+      "reviews_count": 11,
+      "agent": {
+        "name": "Salma Nabil",
+        "phone": "+20 102 345 6789",
+        "email": "salma@example.com"
+      },
+      "verification_status": "Verified",
+      "payment_options": ["Cash", "Bank financing"],
+      "property_category": "Villa",
+      "parking_type": "Private covered parking",
+      "discount_percentage": 5
+    },
+    {
+      "id": 4,
+      "name": "Nile View Villa",
+      "type": "Duplex Apartment",
+      "purpose": "For Sale",
+      "price": 118000,
+      "currency": "USD",
+      "price_egp": 5900000,
+      "location": {
+        "city": "Maadi",
+        "area": "Sarayat El Maadi",
+        "country": "Egypt",
+        "coordinates": {
+          "lat": 29.9602,
+          "lng": 31.2589
+        }
+      },
+      "address": "Sarayat El Maadi, Cairo",
+      "area_sqm": 185,
+      "land_area_sqm": 0,
+      "bedrooms": 3,
+      "bathrooms": 3,
+      "living_rooms": 2,
+      "floors": 2,
+      "parking_spaces": 1,
+      "furnished": true,
+      "amenities": [
+        "Garden",
+        "Balcony",
+        "Maid's room",
+        "Private garage",
+        "Security"
+      ],
+      "description": "An elegant Maadi villa with expansive reception spaces, multiple balconies, and a mature landscaped garden. The furnished interiors are arranged for comfortable family routines, while the maid's room, garage, and secure setting add day-to-day convenience in one of Cairo's most established neighborhoods.",
+      "year_built": 2019,
+      "status": "Available",
+      "images": [
+        "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "rating": 4.7,
+      "reviews_count": 15,
+      "agent": {
+        "name": "Karim Samir",
+        "phone": "+20 103 456 7890",
+        "email": "karim@example.com"
+      },
+      "verification_status": "Verified",
+      "payment_options": ["Cash"],
+      "property_category": "Apartment",
+      "parking_type": "Dedicated parking space",
+      "unit_floor": 4,
+      "discount_percentage": 20
+    },
+    {
+      "id": 5,
+      "name": "Desert Pearl Villa",
+      "type": "Twin House",
+      "purpose": "For Sale",
+      "price": 144000,
+      "currency": "USD",
+      "price_egp": 7200000,
+      "location": {
+        "city": "6th of October",
+        "area": "O West",
+        "country": "Egypt",
+        "coordinates": {
+          "lat": 29.9985,
+          "lng": 30.9278
+        }
+      },
+      "address": "O West, 6th of October City",
+      "area_sqm": 245,
+      "land_area_sqm": 310,
+      "bedrooms": 4,
+      "bathrooms": 3,
+      "living_rooms": 1,
+      "floors": 2,
+      "parking_spaces": 1,
+      "furnished": false,
+      "amenities": [
+        "Garden",
+        "Terrace",
+        "Clubhouse",
+        "Swimming pool",
+        "Security"
+      ],
+      "description": "A contemporary twin house with an open-plan reception, private garden, and terrace overlooking a landscaped community. Residents can enjoy the clubhouse and pool while keeping the privacy of a well-proportioned home designed for modern family life.",
+      "year_built": 2023,
+      "status": "Available",
+      "images": [
+        "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "rating": 4.5,
+      "reviews_count": 9,
+      "agent": {
+        "name": "Youssef Tarek",
+        "phone": "+20 104 567 8901",
+        "email": "youssef@example.com"
+      },
+      "verification_status": "Verified",
+      "payment_options": ["Cash", "Installments"],
+      "property_category": "Villa",
+      "parking_type": "Dedicated parking space",
+      "discount_percentage": 12
+    },
+    {
+      "id": 6,
+      "name": "Lagoon Escape Villa",
+      "type": "Beach Villa",
+      "purpose": "For Rent",
+      "price": 280,
+      "currency": "USD",
+      "price_egp": 14000,
+      "location": {
+        "city": "Ain Sokhna",
+        "area": "La Vista",
+        "country": "Egypt",
+        "coordinates": {
+          "lat": 29.6121,
+          "lng": 32.3324
+        }
+      },
+      "address": "La Vista, Ain Sokhna",
+      "area_sqm": 190,
+      "land_area_sqm": 260,
+      "bedrooms": 3,
+      "bathrooms": 3,
+      "living_rooms": 1,
+      "floors": 2,
+      "parking_spaces": 1,
+      "furnished": true,
+      "amenities": [
+        "Shared pool",
+        "Sea view",
+        "Beach access",
+        "Wi-Fi",
+        "BBQ area"
+      ],
+      "description": "A furnished family getaway with sea views, airy bedrooms, and straightforward access to the beach and resort pool. The outdoor BBQ corner makes it especially suitable for long weekends, while Wi-Fi and complete furnishings support a relaxed stay without extra planning.",
+      "year_built": 2022,
+      "status": "Available",
+      "images": [
+        "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "rating": 4.8,
+      "reviews_count": 27,
+      "agent": {
+        "name": "Nour Ahmed",
+        "phone": "+20 105 678 9012",
+        "email": "nour@example.com"
+      },
+      "verification_status": "Verified",
+      "minimum_stay_nights": 2,
+      "price_period": "per_night",
+      "property_category": "Villa",
+      "parking_type": "Dedicated parking space",
+      "discount_percentage": 25
+    },
+    {
+      "id": 7,
+      "name": "Cedar Family Villa",
+      "type": "Hotel Apartment",
+      "purpose": "For Sale",
+      "price": 92000,
+      "currency": "USD",
+      "price_egp": 4600000,
+      "location": {
+        "city": "New Cairo",
+        "area": "Madinaty",
+        "country": "Egypt",
+        "coordinates": {
+          "lat": 30.1021,
+          "lng": 31.6462
+        }
+      },
+      "address": "Madinaty, New Cairo",
+      "area_sqm": 105,
+      "land_area_sqm": 0,
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "living_rooms": 2,
+      "floors": 1,
+      "parking_spaces": 1,
+      "furnished": false,
+      "amenities": [
+        "Private garden",
+        "Garage",
+        "Clubhouse",
+        "Kids area",
+        "Security"
+      ],
+      "description": "A family-sized home in Madinaty with a private garden, generous bedrooms, and separate formal and everyday living spaces. Set within a well-planned community close to services, it offers the balance of quiet residential streets and convenient access to shopping, schools, and leisure.",
+      "year_built": 2021,
+      "status": "Available",
+      "images": [
+        "https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "rating": 4.7,
+      "reviews_count": 21,
+      "agent": {
+        "name": "Hana Mostafa",
+        "phone": "+20 106 789 0123",
+        "email": "hana@example.com"
+      },
+      "verification_status": "Verified",
+      "payment_options": ["Cash", "Installments"],
+      "property_category": "Hotel Apartment",
+      "parking_type": "Dedicated parking space",
+      "unit_floor": 9,
+      "discount_percentage": 8
+    },
+    {
+      "id": 8,
+      "name": "Sunset Hills Villa",
+      "type": "Luxury Villa",
+      "purpose": "For Sale",
+      "price": 430000,
+      "currency": "USD",
+      "price_egp": 21500000,
+      "location": {
+        "city": "New Capital",
+        "area": "R7 District",
+        "country": "Egypt",
+        "coordinates": {
+          "lat": 30.0134,
+          "lng": 31.7438
+        }
+      },
+      "address": "R7 District, New Administrative Capital",
+      "area_sqm": 410,
+      "land_area_sqm": 550,
+      "bedrooms": 6,
+      "bathrooms": 6,
+      "living_rooms": 3,
+      "floors": 3,
+      "parking_spaces": 3,
+      "furnished": false,
+      "amenities": [
+        "Private pool",
+        "Garden",
+        "Smart home",
+        "Elevator",
+        "Garage",
+        "Security"
+      ],
+      "description": "A premium three-level villa designed for upscale family living, with an elevator, smart-home features, private pool, and expansive indoor-outdoor entertaining areas. Large bedrooms and three reception rooms allow the home to adapt easily to formal hosting, family time, and private workspaces.",
+      "year_built": 2024,
+      "status": "Available",
+      "images": [
+        "https://images.unsplash.com/photo-1600573472550-8090b5e0745e?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "rating": 4.9,
+      "reviews_count": 7,
+      "agent": {
+        "name": "Adam Fathy",
+        "phone": "+20 107 890 1234",
+        "email": "adam@example.com"
+      },
+      "verification_status": "Verified",
+      "payment_options": ["Cash", "Installments"],
+      "property_category": "Villa",
+      "parking_type": "Private covered parking",
+      "discount_percentage": 18
+    },
+    {
+      "id": 9,
+      "name": "Olive Garden Villa",
+      "type": "Penthouse",
+      "purpose": "For Sale",
+      "price": 160000,
+      "currency": "USD",
+      "price_egp": 8000000,
+      "location": {
+        "city": "Sheikh Zayed",
+        "area": "Beverly Hills",
+        "country": "Egypt",
+        "coordinates": {
+          "lat": 30.0568,
+          "lng": 30.9731
+        }
+      },
+      "address": "Beverly Hills, Sheikh Zayed City",
+      "area_sqm": 205,
+      "land_area_sqm": 0,
+      "bedrooms": 3,
+      "bathrooms": 3,
+      "living_rooms": 1,
+      "floors": 1,
+      "parking_spaces": 2,
+      "furnished": false,
+      "amenities": [
+        "Garden",
+        "Terrace",
+        "Clubhouse",
+        "Shared pool",
+        "Security"
+      ],
+      "description": "A comfortable townhouse with a private outdoor space in a leafy residential compound. The efficient two-floor layout provides bright bedrooms, a welcoming reception, and an easy connection to shared leisure facilities, making it a sensible first family home or investment property.",
+      "year_built": 2020,
+      "status": "Available",
+      "images": [
+        "https://images.unsplash.com/photo-1600607688969-a5bfcd646154?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "rating": 4.4,
+      "reviews_count": 13,
+      "agent": {
+        "name": "Laila Mahmoud",
+        "phone": "+20 108 901 2345",
+        "email": "laila@example.com"
+      },
+      "verification_status": "Verified",
+      "payment_options": ["Cash", "Bank financing"],
+      "property_category": "Apartment",
+      "parking_type": "Private covered parking",
+      "unit_floor": 12,
+      "discount_percentage": 10
+    },
+    {
+      "id": 10,
+      "name": "Coral Bay Villa",
+      "type": "Hotel Apartment",
+      "purpose": "For Rent",
+      "price": 175,
+      "currency": "USD",
+      "price_egp": 8750,
+      "location": {
+        "city": "Hurghada",
+        "area": "Sahl Hasheesh",
+        "country": "Egypt",
+        "coordinates": {
+          "lat": 27.0385,
+          "lng": 33.8932
+        }
+      },
+      "address": "Sahl Hasheesh, Hurghada, Red Sea",
+      "area_sqm": 95,
+      "land_area_sqm": 0,
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "living_rooms": 2,
+      "floors": 1,
+      "parking_spaces": 1,
+      "furnished": true,
+      "amenities": [
+        "Private pool",
+        "Sea view",
+        "Beach access",
+        "Garden",
+        "Wi-Fi",
+        "Housekeeping"
+      ],
+      "description": "A fully furnished coastal villa with a private pool, outdoor dining area, and easy beach access in Sahl Hasheesh. It combines resort-style amenities with the space of a private home, including housekeeping support and comfortable room arrangements for families or groups.",
+      "year_built": 2023,
+      "status": "Available",
+      "images": [
+        "https://images.unsplash.com/photo-1600607688960-e095ff83135c?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "rating": 4.9,
+      "reviews_count": 36,
+      "agent": {
+        "name": "Ziad Emad",
+        "phone": "+20 109 012 3456",
+        "email": "ziad@example.com"
+      },
+      "verification_status": "Verified",
+      "minimum_stay_nights": 3,
+      "price_period": "per_night",
+      "property_category": "Hotel Apartment",
+      "parking_type": "Dedicated parking space",
+      "unit_floor": 5,
+      "discount_percentage": 15
+    },
+    {
+      "id": 11,
+      "name": "Jasmine Courtyard Villa",
+      "type": "Luxury Villa",
+      "purpose": "For Sale",
+      "price": 290000,
+      "currency": "USD",
+      "price_egp": 14500000,
+      "location": {
+        "city": "New Cairo",
+        "area": "Katameya Heights",
+        "country": "Egypt",
+        "coordinates": {
+          "lat": 29.9904,
+          "lng": 31.4129
+        }
+      },
+      "address": "Katameya Heights, New Cairo",
+      "area_sqm": 345,
+      "land_area_sqm": 480,
+      "bedrooms": 5,
+      "bathrooms": 5,
+      "living_rooms": 2,
+      "floors": 2,
+      "parking_spaces": 2,
+      "furnished": true,
+      "amenities": [
+        "Private pool",
+        "Courtyard",
+        "Golf view",
+        "Maid's room",
+        "Security"
+      ],
+      "description": "A refined villa overlooking the greenery of Katameya Heights, centered around a peaceful courtyard and private pool. Its furnished interiors include generous reception rooms, a maid's room, and calm bedroom suites, creating an elegant home for buyers who value privacy and established surroundings.",
+      "year_built": 2021,
+      "status": "Available",
+      "rating": 4.8,
+      "reviews_count": 19,
+      "agent": {
+        "name": "Rana Khaled",
+        "phone": "+20 110 123 4567",
+        "email": "rana@example.com"
+      },
+      "verification_status": "Verified",
+      "payment_options": ["Cash", "Installments"],
+      "images": [
+        "https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "property_category": "Villa",
+      "parking_type": "Private covered parking",
+      "discount_percentage": 7
+    },
+    {
+      "id": 12,
+      "name": "Marina Breeze Villa",
+      "type": "Hotel Apartment",
+      "purpose": "For Rent",
+      "price": 145,
+      "currency": "USD",
+      "price_egp": 7250,
+      "location": {
+        "city": "North Coast",
+        "area": "Marassi",
+        "country": "Egypt",
+        "coordinates": {
+          "lat": 30.9751,
+          "lng": 28.7312
+        }
+      },
+      "address": "Marassi, Sidi Abdel Rahman, North Coast",
+      "area_sqm": 88,
+      "land_area_sqm": 0,
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "living_rooms": 1,
+      "floors": 1,
+      "parking_spaces": 1,
+      "furnished": true,
+      "amenities": [
+        "Pool access",
+        "Marina view",
+        "Beach access",
+        "Wi-Fi",
+        "Outdoor dining"
+      ],
+      "description": "A breezy furnished villa near the marina, arranged for effortless summer holidays with shaded outdoor dining and close access to the beach. The interiors are light and practical, while pool access and nearby cafés give guests a complete North Coast experience without long drives.",
+      "year_built": 2022,
+      "status": "Available",
+      "rating": 4.7,
+      "reviews_count": 24,
+      "agent": {
+        "name": "Tamer Ehab",
+        "phone": "+20 111 234 5678",
+        "email": "tamer@example.com"
+      },
+      "verification_status": "Verified",
+      "minimum_stay_nights": 3,
+      "price_period": "per_night",
+      "property_category": "Hotel Apartment",
+      "parking_type": "Dedicated parking space",
+      "unit_floor": 7,
+      "images": [
+        "https://images.unsplash.com/photo-1510798831971-661eb04b3739?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "discount_percentage": 20
+    },
+    {
+      "id": 13,
+      "name": "Maple Grove Villa",
+      "type": "Standalone Villa",
+      "purpose": "For Sale",
+      "price": 196000,
+      "currency": "USD",
+      "price_egp": 9800000,
+      "location": {
+        "city": "Sheikh Zayed",
+        "area": "Allegria",
+        "country": "Egypt",
+        "coordinates": {
+          "lat": 30.0472,
+          "lng": 30.9464
+        }
+      },
+      "address": "Allegria, Sheikh Zayed City",
+      "area_sqm": 295,
+      "land_area_sqm": 420,
+      "bedrooms": 4,
+      "bathrooms": 4,
+      "living_rooms": 2,
+      "floors": 2,
+      "parking_spaces": 2,
+      "furnished": false,
+      "amenities": [
+        "Private garden",
+        "Clubhouse",
+        "Golf course",
+        "Storage room",
+        "Security"
+      ],
+      "description": "A well-kept standalone villa in Allegria with leafy views, a private garden, and a flexible layout for family life. The additional storage room and nearby clubhouse add practical value, while the quiet setting offers a welcome retreat within easy reach of Sheikh Zayed's services.",
+      "year_built": 2018,
+      "status": "Available",
+      "rating": 4.6,
+      "reviews_count": 16,
+      "agent": {
+        "name": "Dina Hossam",
+        "phone": "+20 112 345 6789",
+        "email": "dina@example.com"
+      },
+      "verification_status": "Verified",
+      "payment_options": ["Cash", "Bank financing"],
+      "images": [
+        "https://images.unsplash.com/photo-1613977257363-707ba9348227?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "property_category": "Villa",
+      "parking_type": "Private covered parking",
+      "discount_percentage": 12
+    },
+    {
+      "id": 14,
+      "name": "Sapphire Dunes Villa",
+      "type": "Beach Villa",
+      "purpose": "For Rent",
+      "price": 310,
+      "currency": "USD",
+      "price_egp": 15500,
+      "location": {
+        "city": "Ain Sokhna",
+        "area": "IL Monte Galala",
+        "country": "Egypt",
+        "coordinates": {
+          "lat": 29.4977,
+          "lng": 32.4545
+        }
+      },
+      "address": "IL Monte Galala, Ain Sokhna",
+      "area_sqm": 175,
+      "land_area_sqm": 240,
+      "bedrooms": 3,
+      "bathrooms": 3,
+      "living_rooms": 1,
+      "floors": 2,
+      "parking_spaces": 1,
+      "furnished": true,
+      "amenities": [
+        "Lagoon view",
+        "Shared pool",
+        "Beach shuttle",
+        "Wi-Fi",
+        "Smart TV"
+      ],
+      "description": "A stylish weekend villa with lagoon views and a fully furnished interior tailored to easy short stays. Guests can enjoy a shared pool, beach shuttle, and a comfortable lounge with Smart TV, making it a convenient base for couples, families, and small groups.",
+      "year_built": 2024,
+      "status": "Available",
+      "rating": 4.8,
+      "reviews_count": 14,
+      "agent": {
+        "name": "Mariam Ashraf",
+        "phone": "+20 113 456 7890",
+        "email": "mariam@example.com"
+      },
+      "verification_status": "Verified",
+      "minimum_stay_nights": 2,
+      "images": [
+        "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "price_period": "per_night",
+      "property_category": "Villa",
+      "parking_type": "Dedicated parking space",
+      "discount_percentage": 25
+    },
+    {
+      "id": 15,
+      "name": "Royal Park Villa",
+      "type": "Luxury Villa",
+      "purpose": "For Sale",
+      "price": 470000,
+      "currency": "USD",
+      "price_egp": 23500000,
+      "location": {
+        "city": "New Cairo",
+        "area": "Hyde Park",
+        "country": "Egypt",
+        "coordinates": {
+          "lat": 29.9735,
+          "lng": 31.5314
+        }
+      },
+      "address": "Hyde Park, New Cairo",
+      "area_sqm": 440,
+      "land_area_sqm": 620,
+      "bedrooms": 6,
+      "bathrooms": 6,
+      "living_rooms": 3,
+      "floors": 3,
+      "parking_spaces": 3,
+      "furnished": false,
+      "amenities": [
+        "Private pool",
+        "Smart home",
+        "Roof terrace",
+        "Driver's room",
+        "Security"
+      ],
+      "description": "An expansive luxury residence with six bedrooms, a private pool, and a roof terrace for open views across the compound. Thoughtful service spaces, smart-home readiness, and three reception rooms make it ideal for large families who want both impressive entertaining areas and everyday functionality.",
+      "year_built": 2025,
+      "status": "Available",
+      "rating": 4.9,
+      "reviews_count": 8,
+      "agent": {
+        "name": "Sherif Walid",
+        "phone": "+20 114 567 8901",
+        "email": "sherif@example.com"
+      },
+      "verification_status": "Verified",
+      "payment_options": ["Cash", "Installments"],
+      "images": [
+        "https://images.unsplash.com/photo-1613553497126-a44624272024?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "property_category": "Villa",
+      "parking_type": "Private covered parking",
+      "discount_percentage": 5
+    },
+    {
+      "id": 16,
+      "name": "Acacia Corner Villa",
+      "type": "Hotel Apartment",
+      "purpose": "For Sale",
+      "price": 78000,
+      "currency": "USD",
+      "price_egp": 3900000,
+      "location": {
+        "city": "6th of October",
+        "area": "Mountain View iCity",
+        "country": "Egypt",
+        "coordinates": {
+          "lat": 30.0138,
+          "lng": 30.8776
+        }
+      },
+      "address": "Mountain View iCity, 6th of October",
+      "area_sqm": 82,
+      "land_area_sqm": 0,
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "living_rooms": 1,
+      "floors": 1,
+      "parking_spaces": 1,
+      "furnished": false,
+      "amenities": [
+        "Corner garden",
+        "Terrace",
+        "Clubhouse",
+        "Kids area",
+        "Security"
+      ],
+      "description": "A bright corner twin house that benefits from a larger garden and additional natural light. Its efficient floor plan includes four bedrooms and a comfortable reception area, while the surrounding community provides family-friendly amenities, landscaped walks, and controlled access.",
+      "year_built": 2022,
+      "status": "Available",
+      "rating": 4.5,
+      "reviews_count": 12,
+      "agent": {
+        "name": "Farah Magdy",
+        "phone": "+20 115 678 9012",
+        "email": "farah@example.com"
+      },
+      "verification_status": "Verified",
+      "payment_options": ["Cash", "Installments"],
+      "images": [
+        "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "property_category": "Hotel Apartment",
+      "parking_type": "Dedicated parking space",
+      "unit_floor": 3,
+      "discount_percentage": 18
+    },
+    {
+      "id": 17,
+      "name": "Riviera Sun Villa",
+      "type": "Beach Villa",
+      "purpose": "For Rent",
+      "price": 520,
+      "currency": "USD",
+      "price_egp": 26000,
+      "location": {
+        "city": "El Gouna",
+        "area": "Sabina",
+        "country": "Egypt",
+        "coordinates": {
+          "lat": 27.4056,
+          "lng": 33.6817
+        }
+      },
+      "address": "Sabina, El Gouna, Red Sea",
+      "area_sqm": 260,
+      "land_area_sqm": 370,
+      "bedrooms": 4,
+      "bathrooms": 4,
+      "living_rooms": 2,
+      "floors": 2,
+      "parking_spaces": 2,
+      "furnished": true,
+      "amenities": [
+        "Private pool",
+        "Lagoon view",
+        "Boat dock",
+        "Wi-Fi",
+        "Housekeeping"
+      ],
+      "description": "A polished El Gouna villa with a private pool, lagoon frontage, and a boat dock for an elevated holiday experience. The furnished interiors open onto generous outdoor spaces, while housekeeping and reliable Wi-Fi make extended stays as comfortable as short escapes.",
+      "year_built": 2023,
+      "status": "Available",
+      "rating": 4.9,
+      "reviews_count": 41,
+      "agent": {
+        "name": "Hisham Atef",
+        "phone": "+20 116 789 0123",
+        "email": "hisham@example.com"
+      },
+      "verification_status": "Verified",
+      "minimum_stay_nights": 3,
+      "price_period": "per_night",
+      "property_category": "Villa",
+      "parking_type": "Private covered parking",
+      "images": [
+        "https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "discount_percentage": 10
+    },
+    {
+      "id": 18,
+      "name": "Orchid Lane Villa",
+      "type": "Apartment",
+      "purpose": "For Sale",
+      "price": 99000,
+      "currency": "USD",
+      "price_egp": 4950000,
+      "location": {
+        "city": "New Capital",
+        "area": "R8 District",
+        "country": "Egypt",
+        "coordinates": {
+          "lat": 29.9931,
+          "lng": 31.7528
+        }
+      },
+      "address": "R8 District, New Administrative Capital",
+      "area_sqm": 135,
+      "land_area_sqm": 0,
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "living_rooms": 1,
+      "floors": 1,
+      "parking_spaces": 1,
+      "furnished": false,
+      "amenities": [
+        "Garden",
+        "Terrace",
+        "Community park",
+        "Retail area",
+        "Security"
+      ],
+      "description": "A modern townhouse in the growing R8 District, featuring a private garden, terrace, and sensible three-bedroom layout. Close to community parks and retail services, it offers a manageable home size for buyers seeking a new-build environment and straightforward daily convenience.",
+      "year_built": 2024,
+      "status": "Available",
+      "rating": 4.5,
+      "reviews_count": 10,
+      "agent": {
+        "name": "Nadine Ali",
+        "phone": "+20 117 890 1234",
+        "email": "nadine@example.com"
+      },
+      "verification_status": "Verified",
+      "payment_options": ["Cash", "Installments"],
+      "images": [
+        "https://images.unsplash.com/photo-1615874959474-d609969a20ed?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "property_category": "Apartment",
+      "parking_type": "Dedicated parking space",
+      "unit_floor": 8,
+      "discount_percentage": 15
+    },
+    {
+      "id": 19,
+      "name": "Bayfront Retreat Villa",
+      "type": "Hotel Apartment",
+      "purpose": "For Rent",
+      "price": 110,
+      "currency": "USD",
+      "price_egp": 5500,
+      "location": {
+        "city": "Ras Sudr",
+        "area": "La Hacienda",
+        "country": "Egypt",
+        "coordinates": {
+          "lat": 29.6071,
+          "lng": 32.7118
+        }
+      },
+      "address": "La Hacienda, Ras Sudr, South Sinai",
+      "area_sqm": 70,
+      "land_area_sqm": 0,
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "living_rooms": 1,
+      "floors": 1,
+      "parking_spaces": 1,
+      "furnished": true,
+      "amenities": [
+        "Sea view",
+        "Beach access",
+        "Private garden",
+        "BBQ area",
+        "Wi-Fi"
+      ],
+      "description": "A laid-back beachfront retreat with sea views, a private garden, and an outdoor BBQ area made for sunset meals. Fully furnished rooms and direct beach access keep the experience simple and restorative, whether visiting for a quick break or a longer coastal holiday.",
+      "year_built": 2021,
+      "status": "Available",
+      "rating": 4.7,
+      "reviews_count": 22,
+      "agent": {
+        "name": "Khaled Amir",
+        "phone": "+20 118 901 2345",
+        "email": "khaled@example.com"
+      },
+      "verification_status": "Verified",
+      "minimum_stay_nights": 2,
+      "images": [
+        "https://images.unsplash.com/photo-1600121848594-d8644e57abab?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "price_period": "per_night",
+      "property_category": "Hotel Apartment",
+      "parking_type": "Dedicated parking space",
+      "unit_floor": 4,
+      "discount_percentage": 8
+    },
+    {
+      "id": 20,
+      "name": "Willow Crest Villa",
+      "type": "Standalone Villa",
+      "purpose": "For Sale",
+      "price": 238000,
+      "currency": "USD",
+      "price_egp": 11900000,
+      "location": {
+        "city": "6th of October",
+        "area": "Sodic West",
+        "country": "Egypt",
+        "coordinates": {
+          "lat": 30.0189,
+          "lng": 30.8799
+        }
+      },
+      "address": "Sodic West, 6th of October City",
+      "area_sqm": 315,
+      "land_area_sqm": 435,
+      "bedrooms": 5,
+      "bathrooms": 4,
+      "living_rooms": 2,
+      "floors": 2,
+      "parking_spaces": 2,
+      "furnished": false,
+      "amenities": [
+        "Garden",
+        "Garage",
+        "Clubhouse",
+        "Jogging track",
+        "Security"
+      ],
+      "description": "A thoughtfully planned villa with five bedrooms, two living areas, and a private garden in a mature West Cairo community. Its garage, nearby clubhouse, and jogging paths support an active family lifestyle while preserving the privacy of a standalone home.",
+      "year_built": 2020,
+      "status": "Available",
+      "rating": 4.7,
+      "reviews_count": 17,
+      "agent": {
+        "name": "Sara Fawzy",
+        "phone": "+20 119 012 3456",
+        "email": "sara@example.com"
+      },
+      "verification_status": "Verified",
+      "payment_options": ["Cash", "Bank financing"],
+      "images": [
+        "https://images.unsplash.com/photo-1605146769289-440113cc3d00?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "property_category": "Villa",
+      "parking_type": "Private covered parking",
+      "discount_percentage": 22
+    },
+    {
+      "id": 21,
+      "name": "Seashell Haven Villa",
+      "type": "Beach Villa",
+      "purpose": "For Rent",
+      "price": 465,
+      "currency": "USD",
+      "price_egp": 23250,
+      "location": {
+        "city": "North Coast",
+        "area": "Hacienda Bay",
+        "country": "Egypt",
+        "coordinates": {
+          "lat": 30.9672,
+          "lng": 28.7876
+        }
+      },
+      "address": "Hacienda Bay, North Coast",
+      "area_sqm": 240,
+      "land_area_sqm": 350,
+      "bedrooms": 4,
+      "bathrooms": 4,
+      "living_rooms": 2,
+      "floors": 2,
+      "parking_spaces": 2,
+      "furnished": true,
+      "amenities": [
+        "Private pool",
+        "Beach access",
+        "Garden",
+        "Wi-Fi",
+        "Golf cart"
+      ],
+      "description": "A welcoming seaside villa with a private pool, beach access, and a golf cart for easy movement around the community. The spacious furnished layout includes two living areas and a garden, allowing families to spread out comfortably between beach days and relaxed evenings at home.",
+      "year_built": 2022,
+      "status": "Available",
+      "rating": 4.8,
+      "reviews_count": 29,
+      "agent": {
+        "name": "Amr Saad",
+        "phone": "+20 120 123 4567",
+        "email": "amr@example.com"
+      },
+      "verification_status": "Verified",
+      "minimum_stay_nights": 3,
+      "images": [
+        "https://images.unsplash.com/photo-1605276374104-dee2a0ed3cd6?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "price_period": "per_night",
+      "property_category": "Villa",
+      "parking_type": "Private covered parking",
+      "discount_percentage": 12
+    },
+    {
+      "id": 22,
+      "name": "Lakeside Haven Villa",
+      "type": "Duplex Apartment",
+      "purpose": "For Sale",
+      "price": 145000,
+      "currency": "USD",
+      "price_egp": 7250000,
+      "location": {
+        "city": "New Cairo",
+        "area": "Zed East",
+        "country": "Egypt",
+        "coordinates": {
+          "lat": 30.0441,
+          "lng": 31.5792
+        }
+      },
+      "address": "Zed East, New Cairo",
+      "area_sqm": 210,
+      "land_area_sqm": 0,
+      "bedrooms": 3,
+      "bathrooms": 3,
+      "living_rooms": 2,
+      "floors": 2,
+      "parking_spaces": 2,
+      "furnished": false,
+      "amenities": [
+        "Lake view",
+        "Smart home",
+        "Garden",
+        "Elevator",
+        "Security"
+      ],
+      "description": "A contemporary three-floor home with lake views, five bedroom suites, and smart-home infrastructure. The elevator and carefully separated social spaces make it easy to enjoy over time, while the garden brings a calm outdoor element to this polished New Cairo address.",
+      "year_built": 2025,
+      "status": "Available",
+      "rating": 4.8,
+      "reviews_count": 6,
+      "agent": {
+        "name": "Mai Reda",
+        "phone": "+20 121 234 5678",
+        "email": "mai@example.com"
+      },
+      "verification_status": "Verified",
+      "payment_options": ["Cash", "Installments"],
+      "images": [
+        "https://images.unsplash.com/photo-1600047509358-9dc75507daeb?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "property_category": "Apartment",
+      "parking_type": "Private covered parking",
+      "unit_floor": 10,
+      "discount_percentage": 20
+    },
+    {
+      "id": 23,
+      "name": "Golden Sands Villa",
+      "type": "Hotel Apartment",
+      "purpose": "For Rent",
+      "price": 95,
+      "currency": "USD",
+      "price_egp": 4750,
+      "location": {
+        "city": "Dahab",
+        "area": "Laguna",
+        "country": "Egypt",
+        "coordinates": {
+          "lat": 28.4818,
+          "lng": 34.5049
+        }
+      },
+      "address": "Laguna, Dahab, South Sinai",
+      "area_sqm": 62,
+      "land_area_sqm": 0,
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "living_rooms": 1,
+      "floors": 1,
+      "parking_spaces": 1,
+      "furnished": true,
+      "amenities": [
+        "Beach access",
+        "Mountain view",
+        "Outdoor shower",
+        "Wi-Fi",
+        "BBQ area"
+      ],
+      "description": "A relaxed one-floor Dahab villa close to the shore, pairing mountain views with a simple beach-house atmosphere. Outdoor showers, a BBQ area, and fully furnished rooms make it well suited to small families and friends looking for an unhurried Red Sea escape.",
+      "year_built": 2020,
+      "status": "Available",
+      "rating": 4.6,
+      "reviews_count": 25,
+      "agent": {
+        "name": "Basma Raouf",
+        "phone": "+20 122 345 6789",
+        "email": "basma@example.com"
+      },
+      "verification_status": "Verified",
+      "minimum_stay_nights": 2,
+      "images": [
+        "https://images.unsplash.com/photo-1600585154363-67eb9e2e2099?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "price_period": "per_night",
+      "property_category": "Hotel Apartment",
+      "parking_type": "Dedicated parking space",
+      "unit_floor": 2,
+      "discount_percentage": 5
+    },
+    {
+      "id": 24,
+      "name": "Magnolia Estate Villa",
+      "type": "Luxury Villa",
+      "purpose": "For Sale",
+      "price": 520000,
+      "currency": "USD",
+      "price_egp": 26000000,
+      "location": {
+        "city": "Sheikh Zayed",
+        "area": "The Estates",
+        "country": "Egypt",
+        "coordinates": {
+          "lat": 30.1035,
+          "lng": 30.8838
+        }
+      },
+      "address": "The Estates, Sheikh Zayed City",
+      "area_sqm": 480,
+      "land_area_sqm": 700,
+      "bedrooms": 7,
+      "bathrooms": 7,
+      "living_rooms": 3,
+      "floors": 3,
+      "parking_spaces": 4,
+      "furnished": false,
+      "amenities": [
+        "Private pool",
+        "Large garden",
+        "Smart home",
+        "Elevator",
+        "Driver's room",
+        "Security"
+      ],
+      "description": "A landmark family estate with seven bedrooms, a large garden, private pool, and service accommodation. The generous land plot allows a rare sense of openness, while smart-home features, an elevator, and four parking spaces complete a residence designed for scale and comfort.",
+      "year_built": 2024,
+      "status": "Available",
+      "rating": 4.9,
+      "reviews_count": 5,
+      "agent": {
+        "name": "Ola Sherif",
+        "phone": "+20 123 456 7890",
+        "email": "ola@example.com"
+      },
+      "verification_status": "Verified",
+      "payment_options": ["Cash", "Installments"],
+      "images": [
+        "https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "property_category": "Villa",
+      "parking_type": "Private covered parking",
+      "discount_percentage": 25
+    },
+    {
+      "id": 25,
+      "name": "Canal View Villa",
+      "type": "Hotel Apartment",
+      "purpose": "For Rent",
+      "price": 190,
+      "currency": "USD",
+      "price_egp": 9500,
+      "location": {
+        "city": "El Gouna",
+        "area": "West Golf",
+        "country": "Egypt",
+        "coordinates": {
+          "lat": 27.3961,
+          "lng": 33.6789
+        }
+      },
+      "address": "West Golf, El Gouna, Red Sea",
+      "area_sqm": 110,
+      "land_area_sqm": 0,
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "living_rooms": 1,
+      "floors": 1,
+      "parking_spaces": 1,
+      "furnished": true,
+      "amenities": [
+        "Canal view",
+        "Shared pool",
+        "Private dock",
+        "Wi-Fi",
+        "Housekeeping"
+      ],
+      "description": "A comfortable furnished villa overlooking a quiet canal in El Gouna's West Golf area. With a private dock, shared pool access, and attentive housekeeping, the property gives guests a serene waterside setting while remaining close to dining, marina activities, and resort services.",
+      "year_built": 2019,
+      "status": "Available",
+      "rating": 4.7,
+      "reviews_count": 34,
+      "agent": {
+        "name": "Fady Nader",
+        "phone": "+20 124 567 8901",
+        "email": "fady@example.com"
+      },
+      "verification_status": "Verified",
+      "minimum_stay_nights": 3,
+      "price_period": "per_night",
+      "property_category": "Hotel Apartment",
+      "parking_type": "Dedicated parking space",
+      "unit_floor": 11,
+      "images": [
+        "https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "discount_percentage": 15
+    },
+    {
+      "id": 26,
+      "name": "Elm Garden Villa",
+      "type": "Twin House",
+      "purpose": "For Sale",
+      "price": 166000,
+      "currency": "USD",
+      "price_egp": 8300000,
+      "location": {
+        "city": "New Cairo",
+        "area": "Al Rehab",
+        "country": "Egypt",
+        "coordinates": {
+          "lat": 30.0654,
+          "lng": 31.4938
+        }
+      },
+      "address": "Al Rehab City, New Cairo",
+      "area_sqm": 265,
+      "land_area_sqm": 330,
+      "bedrooms": 4,
+      "bathrooms": 4,
+      "living_rooms": 2,
+      "floors": 2,
+      "parking_spaces": 2,
+      "furnished": false,
+      "amenities": [
+        "Garden",
+        "Balcony",
+        "Storage room",
+        "Retail nearby",
+        "Security"
+      ],
+      "description": "A bright twin house in Al Rehab with a private garden, balconies, and practical storage areas for an organized household. Its location near daily retail and community services offers a highly convenient rhythm for families who want space without sacrificing easy access to essentials.",
+      "year_built": 2019,
+      "status": "Available",
+      "rating": 4.5,
+      "reviews_count": 15,
+      "agent": {
+        "name": "Reem Anwar",
+        "phone": "+20 125 678 9012",
+        "email": "reem@example.com"
+      },
+      "verification_status": "Verified",
+      "payment_options": ["Cash", "Bank financing"],
+      "property_category": "Villa",
+      "parking_type": "Private covered parking",
+      "images": [
+        "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "discount_percentage": 10
+    },
+    {
+      "id": 27,
+      "name": "Vista Verde Villa",
+      "type": "Apartment",
+      "purpose": "For Sale",
+      "price": 89000,
+      "currency": "USD",
+      "price_egp": 4450000,
+      "location": {
+        "city": "New Capital",
+        "area": "R5 District",
+        "country": "Egypt",
+        "coordinates": {
+          "lat": 30.0161,
+          "lng": 31.7652
+        }
+      },
+      "address": "R5 District, New Administrative Capital",
+      "area_sqm": 120,
+      "land_area_sqm": 0,
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "living_rooms": 2,
+      "floors": 1,
+      "parking_spaces": 1,
+      "furnished": false,
+      "amenities": [
+        "Garden",
+        "Roof terrace",
+        "Community park",
+        "Clubhouse",
+        "Security"
+      ],
+      "description": "A spacious standalone villa in the R5 District with a garden, roof terrace, and five well-sized bedrooms. The design separates entertaining areas from family rooms, while the surrounding park and clubhouse create a community-focused setting for a new generation of homeowners.",
+      "year_built": 2023,
+      "status": "Available",
+      "rating": 4.6,
+      "reviews_count": 11,
+      "agent": {
+        "name": "Mohamed Essam",
+        "phone": "+20 126 789 0123",
+        "email": "mohamed@example.com"
+      },
+      "verification_status": "Verified",
+      "payment_options": ["Cash", "Installments"],
+      "images": [
+        "https://images.unsplash.com/photo-1600585152915-d208bec867a1?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "property_category": "Apartment",
+      "parking_type": "Dedicated parking space",
+      "unit_floor": 6,
+      "discount_percentage": 18
+    },
+    {
+      "id": 28,
+      "name": "Red Sea Horizon Villa",
+      "type": "Beach Villa",
+      "purpose": "For Rent",
+      "price": 480,
+      "currency": "USD",
+      "price_egp": 24000,
+      "location": {
+        "city": "Hurghada",
+        "area": "El Gouna Road",
+        "country": "Egypt",
+        "coordinates": {
+          "lat": 27.2745,
+          "lng": 33.8023
+        }
+      },
+      "address": "El Gouna Road, Hurghada, Red Sea",
+      "area_sqm": 250,
+      "land_area_sqm": 360,
+      "bedrooms": 5,
+      "bathrooms": 4,
+      "living_rooms": 2,
+      "floors": 2,
+      "parking_spaces": 2,
+      "furnished": true,
+      "amenities": [
+        "Private pool",
+        "Sea view",
+        "Beach access",
+        "Wi-Fi",
+        "Airport transfer"
+      ],
+      "description": "A spacious Red Sea rental villa with five bedrooms, a private pool, and wide sea views. Airport transfer and complete furnishings simplify arrivals, while beach access and two living rooms give larger groups room to enjoy both shared time and personal space.",
+      "year_built": 2023,
+      "status": "Available",
+      "rating": 4.8,
+      "reviews_count": 31,
+      "agent": {
+        "name": "Leila Hamdy",
+        "phone": "+20 127 890 1234",
+        "email": "leila@example.com"
+      },
+      "verification_status": "Verified",
+      "minimum_stay_nights": 3,
+      "price_period": "per_night",
+      "property_category": "Villa",
+      "parking_type": "Private covered parking",
+      "images": [
+        "https://images.unsplash.com/photo-1518780664697-55e3ad937233?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "discount_percentage": 7
+    },
+    {
+      "id": 29,
+      "name": "Gardenia Place Villa",
+      "type": "Hotel Apartment",
+      "purpose": "For Sale",
+      "price": 112000,
+      "currency": "USD",
+      "price_egp": 5600000,
+      "location": {
+        "city": "6th of October",
+        "area": "Palm Hills",
+        "country": "Egypt",
+        "coordinates": {
+          "lat": 30.0124,
+          "lng": 30.9381
+        }
+      },
+      "address": "Palm Hills, 6th of October City",
+      "area_sqm": 125,
+      "land_area_sqm": 0,
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "living_rooms": 1,
+      "floors": 1,
+      "parking_spaces": 1,
+      "furnished": false,
+      "amenities": [
+        "Garden",
+        "Terrace",
+        "Clubhouse",
+        "Sports courts",
+        "Security"
+      ],
+      "description": "A polished townhouse in Palm Hills with a private garden, sunny terrace, and a comfortable three-bedroom layout. Located near sports courts and the clubhouse, it is a practical option for residents who value an active compound lifestyle and uncomplicated everyday living.",
+      "year_built": 2021,
+      "status": "Available",
+      "rating": 4.5,
+      "reviews_count": 18,
+      "agent": {
+        "name": "Wael Sami",
+        "phone": "+20 128 901 2345",
+        "email": "wael@example.com"
+      },
+      "verification_status": "Verified",
+      "payment_options": ["Cash", "Installments"],
+      "images": [
+        "https://images.unsplash.com/photo-1600047509782-20d39509f26d?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "property_category": "Hotel Apartment",
+      "parking_type": "Dedicated parking space",
+      "unit_floor": 14,
+      "discount_percentage": 22
+    },
+    {
+      "id": 30,
+      "name": "Moonlight Cove Villa",
+      "type": "Beach Villa",
+      "purpose": "For Rent",
+      "price": 330,
+      "currency": "USD",
+      "price_egp": 16500,
+      "location": {
+        "city": "Marsa Alam",
+        "area": "Port Ghalib",
+        "country": "Egypt",
+        "coordinates": {
+          "lat": 25.5391,
+          "lng": 34.6421
+        }
+      },
+      "address": "Port Ghalib, Marsa Alam, Red Sea",
+      "area_sqm": 200,
+      "land_area_sqm": 280,
+      "bedrooms": 3,
+      "bathrooms": 3,
+      "living_rooms": 1,
+      "floors": 2,
+      "parking_spaces": 1,
+      "furnished": true,
+      "amenities": [
+        "Sea view",
+        "Shared pool",
+        "Beach access",
+        "Wi-Fi",
+        "Diving nearby"
+      ],
+      "description": "A tranquil furnished villa near Port Ghalib, offering sea views, beach access, and convenient proximity to diving sites. The two-floor design gives families breathing room, while the shared pool and peaceful setting make it a strong choice for a restful Red Sea holiday.",
+      "year_built": 2022,
+      "status": "Available",
+      "rating": 4.7,
+      "reviews_count": 20,
+      "agent": {
+        "name": "Yara Sameh",
+        "phone": "+20 129 012 3456",
+        "email": "yara@example.com"
+      },
+      "verification_status": "Verified",
+      "minimum_stay_nights": 2,
+      "images": [
+        "https://images.unsplash.com/photo-1600573472592-401b489a3cdc?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "price_period": "per_night",
+      "property_category": "Villa",
+      "parking_type": "Dedicated parking space",
+      "discount_percentage": 12
+    }
+  ]
+}
